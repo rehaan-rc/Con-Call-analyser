@@ -1,6 +1,6 @@
 import re
 from typing import Dict, List
-from parser import parse_transcript
+from src.parser import parse_transcript
 
 GUIDANCE_PATTERNS = [
     r"\bguid(e|ance|ing)\b",
