@@ -2,7 +2,7 @@ from typing import Dict, List
 import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-from parser import parse_transcript
+from src.parser import parse_transcript
 
 MODEL_NAME = "ProsusAI/finbert"
 
