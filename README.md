@@ -1,4 +1,4 @@
-# Earnings Call Analyzer — Eternal Limited (ETERNAL)
+# Con-Call-Analyzer — Eternal Limited (ETERNAL)
 
 An automated NLP pipeline and interactive Streamlit dashboard that analyzes consecutive quarterly earnings call transcripts (BSE/NSE filings) to extract **management tone shifts**, **dodged analyst questions**, **forward-looking guidance**, and **risk mentions**—with every finding linked to its exact **page and line number** in the source PDF.
 
