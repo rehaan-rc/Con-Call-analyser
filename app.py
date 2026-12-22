@@ -108,10 +108,16 @@ fig.add_trace(
 )
 fig.update_layout(
     yaxis=dict(title="Tone Score (Pos - Neg Share)", range=[-0.2, 0.4]),
-    yaxis2=dict(title="Questions Dodged", overlaying="y", side="right", range=[0, max(dodge_counts) + 4]),
-    legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
+    yaxis2=dict(
+        title="Questions Dodged",
+        overlaying="y",
+        side="right",
+        range=[0, max(dodge_counts) + 2],
+        dtick=1,
+    ),
+    legend=dict(orientation="h", yanchor="bottom", y=1.08, xanchor="left", x=0),
     height=380,
-    margin=dict(l=40, r=40, t=40, b=40),
+    margin=dict(l=40, r=40, t=55, b=40),
 )
 st.plotly_chart(fig, use_container_width=True)
 
